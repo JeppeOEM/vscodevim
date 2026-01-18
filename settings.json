@@ -1,0 +1,29 @@
+{
+  "explorer.autoReveal": true,
+  "keyboard.dispatch": "keyCode", // must be enabled on linux fr gg to work
+  "extensions.experimental.affinity": {
+    "asvetliakov.vscode-neovim": 1
+  },
+/*   "window.titleBarStyle": "custom" */,
+
+  // "workbench.colorTheme": "Tokyo Night Storm",
+
+
+  // Editor appearance / behavior
+  "sqltools.useNodeRuntime": true,
+  "git.enableSmartCommit": true,
+  "git.autofetch": true,
+  "files.trimTrailingWhitespace": true,
+  "files.autoSaveDelay": 2000,
+  "files.autoSave": "afterDelay",
+  "editor.renderWhitespace": "none",
+  "editor.minimap.enabled": false,
+  "editor.lineNumbers": "relative",
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.cursorSurroundingLines": 2,
+  "diffEditor.ignoreTrimWhitespace": false,
+  "breadcrumbs.enabled": false,
+  "makefile.configureOnOpen": true
+}
